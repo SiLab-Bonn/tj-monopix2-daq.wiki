@@ -1,0 +1,1 @@
+The external trigger scan should be used when a trigger logic unit (TLU) is employed for data taking, for example in beam tests. It distributes triggers to the readout board (not the device under test) which are recorded and added to the data stream. They are prioritized over any other data word when merging data from the different firmware modules.
